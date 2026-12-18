@@ -598,3 +598,8 @@ html.no-intro .intro{display:none}
   .hero::before{background:linear-gradient(180deg,rgba(5,10,24,.9) 0%,rgba(5,10,24,.86) 55%,var(--navy) 100%)}
   .hero .eyebrow{font-size:11px;letter-spacing:.12em;gap:10px}.hero .eyebrow::before{width:18px}
 }
+@media(max-width:680px){
+  .hero-grid h1{order:-2;margin:6px 0 14px}
+  .hero-grid>.qcard{order:-1}
+  .hero{padding-top:calc(71px + 16px)}
+}
