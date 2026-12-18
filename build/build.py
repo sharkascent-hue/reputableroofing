@@ -6,7 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, '..', 'site')
 C = json.load(open(os.path.join(HERE, 'content.json'), encoding='utf8'))
 M = json.load(open(os.path.join(HERE, 'manifest.json')))
-V = '18'
+V = '19'
 DOMAIN = 'https://www.reputableroofing.ie'
 TEL, TEL_H = '01 484 7825', 'tel:+35314847825'
 WA_NUM = '087 211 0304'

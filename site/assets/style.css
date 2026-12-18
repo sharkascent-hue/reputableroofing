@@ -593,3 +593,8 @@ html.no-intro .intro{display:none}
 }
 .menu-open .hdr{background:var(--navy)}
 @media(max-width:680px){.ck{padding:8px 12px calc(8px + env(safe-area-inset-bottom));font-size:11.5px;line-height:1.3}.ck .btn-sm{padding:8px 12px;font-size:13px}}
+.form-note a{white-space:nowrap}
+@media(max-width:680px){
+  .hero::before{background:linear-gradient(180deg,rgba(5,10,24,.9) 0%,rgba(5,10,24,.86) 55%,var(--navy) 100%)}
+  .hero .eyebrow{font-size:11px;letter-spacing:.12em;gap:10px}.hero .eyebrow::before{width:18px}
+}
